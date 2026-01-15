@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hindu Mantras Sangrah</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_about">About</string>
+
+    <!-- Browse Options -->
+    <string name="browse_by_deity">Browse by Deity</string>
+    <string name="browse_by_occasion">Browse by Occasion</string>
+    <string name="browse_by_purpose">Browse by Purpose</string>
+    <string name="browse_by_type">Browse by Type</string>
+
+    <!-- Mantra Detail -->
+    <string name="sanskrit">Sanskrit:</string>
+    <string name="transliteration">Transliteration:</string>
+    <string name="meaning">Meaning:</string>
+    <string name="benefits">Benefits:</string>
+    <string name="how_to_chant">How to Chant:</string>
+    <string name="tags">Tags:</string>
+
+    <!-- Language Toggle -->
+    <string name="hinglish">Hinglish</string>
+    <string name="english">English</string>
+
+    <!-- Search -->
+    <string name="search_hint">Search mantras...</string>
+    <string name="search_empty">🔍 Search for mantras by name, deity, or keywords</string>
+    <string name="no_results">No mantras found</string>
+
+    <!-- Favorites -->
+    <string name="favorites_empty">💔 No favorite mantras yet\n\nTap the ♥ icon on any mantra to add it here</string>
+
+    <!-- Messages -->
+    <string name="no_mantras">No mantras found in this category</string>
+    <string name="favorite_added">Added to favorites</string>
+    <string name="favorite_removed">Removed from favorites</string>
+
+    <!-- ADD THESE AD UNIT IDs -->
+    <!-- For testing, these will show test ads -->
+    <string name="banner_ad_unit_id">ca-app-pub-3940256099942544/6300978111</string>
+    <!-- When ready for production, replace with your real IDs: -->
+    <!-- <string name="banner_ad_unit_id">ca-app-pub-8325309102269941/6397089551</string> -->
+</resources>
